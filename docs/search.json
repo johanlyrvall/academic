@@ -32,7 +32,7 @@
     "href": "index.html",
     "title": "Johan Lyrvall, PhD",
     "section": "",
-    "text": "I am an assistant professor in data science at Dalarna University in Sweden.\nMy research is focused on methodological statistics, specifically complex latent variable modeling for multivariate categorical data. The primary research interest within this broad agenda lies in latent class analysis. Topics from my research portfolio include stepwise estimation, multilevel modeling, and dimensionality reduction.\nIn addition to my methodological statistics research, I contribute to applied research informing economic and political substantive scholarship.\nI also maintain the R package multilevLCA for single- and multilevel latent class analysis with covariates together with Roberto Di Mari."
+    "text": "I am an Associate Senior Lecturer in computing at the School of Information and Engineering, Dalarna University in Sweden.\nMy research is focused on methodological statistics, specifically complex latent variable modeling for multivariate categorical data. The primary research interest within this agenda lies in latent class analysis. Topics from my research portfolio include stepwise estimation, multilevel modeling, and dimensionality reduction.\nIn addition to my methodological statistics research, I contribute to applied research informing economic and political substantive scholarship.\nI also maintain the R package multilevLCA for single- and multilevel latent class analysis with covariates together with Roberto Di Mari."
   },
   {
     "objectID": "cv.html",
